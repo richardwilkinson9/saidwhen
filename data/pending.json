@@ -1,1 +1,6 @@
-{}
+{
+  "anthropic/model-deprecations": {
+    "hash": "d9c144e263ea3cb9c09ec66efd6fc28973d0115bca3a1f76e0a8a5d15a4964b1",
+    "first_seen": "2026-12-01"
+  }
+}
