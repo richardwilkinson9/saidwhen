@@ -425,5 +425,12 @@
     "why": "A restriction or obligation was removed or reworded — 3 lines containing binding language went away. Loosenings are rarely announced.",
     "summary": "Anthropic marked Claude Opus 4.5 as deprecated with a January 22, 2027 retirement date, recommending Claude Opus 5.5, and slightly reworded migration guidance, including removal of some Claude Code–specific instructions.",
     "summary_generated": true
+  },
+  "901d79b71dd98270dbba248c463fbcadfd44f0e8:anthropic/model-deprecations": {
+    "doc": "anthropic/model-deprecations",
+    "significance": "notable",
+    "why": "A restriction or obligation was removed or reworded — 2 lines containing binding language went away. Loosenings are rarely announced.",
+    "summary": "Anthropic expanded its description of how it notifies customers before retiring models, and marked Claude Sonnet 4.5 as retired on Anthropic's own platforms as of November 30, 2026, though it remains available, as deprecated, on Amazon Bedrock.",
+    "summary_generated": true
   }
 }
