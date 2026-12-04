@@ -1,10 +1,6 @@
 {
-  "google/gemini-prohibited-use": {
-    "hash": "fafb6a5018b5f536a53273bb4d0530376522e25fc69677e712e2daf1b1c900ee",
-    "first_seen": "2026-12-03"
-  },
-  "mistral/terms-of-use": {
-    "hash": "bf8d49dafb9d5b4bc8fb676a17b0c37553eb704ed91db6d859263ccdaed9cf4b",
-    "first_seen": "2026-12-03"
+  "meta/llama-use-policy": {
+    "hash": "4248088e0ef1162fb90ef0f5279e1a0c563918ac8b355f224ae5cb78ac4e83b5",
+    "first_seen": "2026-12-04"
   }
 }

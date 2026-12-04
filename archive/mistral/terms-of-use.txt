@@ -48,6 +48,7 @@ If you're a consumer: If you're a commercial customer: If you're a business part
 AI Compliance Hub
 - Models
 - AI Systems
+- Marking and Detection
 Terms
 - Commercial Terms of Service
 - Additional Product Terms
