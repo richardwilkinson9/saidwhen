@@ -446,5 +446,12 @@
     "why": "No binding language changed. Likely wording, structure or navigation.",
     "summary": "Mistral's terms now include a new section or list item titled \"Marking and Detection\"; the diff shows only the heading, with no details of its content.",
     "summary_generated": true
+  },
+  "c1f1cb8afd949d085c06c5f59796907356b81f21:meta/llama-use-policy": {
+    "doc": "meta/llama-use-policy",
+    "significance": "routine",
+    "why": "No binding language changed. Likely wording, structure or navigation.",
+    "summary": "Meta's Llama 3 use-policy page added an \"Enterprise\" link, marked with an external-link arrow, to the top navigation menu; no policy text changed.",
+    "summary_generated": true
   }
 }
