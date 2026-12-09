@@ -453,5 +453,12 @@
     "why": "No binding language changed. Likely wording, structure or navigation.",
     "summary": "Meta's Llama 3 use-policy page added an \"Enterprise\" link, marked with an external-link arrow, to the top navigation menu; no policy text changed.",
     "summary_generated": true
+  },
+  "39f7d32bbd0b6a4d79773695a5bb79e7e31f1d00:anthropic/usage-policy": {
+    "doc": "anthropic/usage-policy",
+    "significance": "notable",
+    "why": "2 lines of binding language were added — this changes what someone is permitted or required to do.",
+    "summary": "Anthropic's usage policy added a new section banning use of its products to develop new or improved methods for breaking widely used cryptography or solving the math it relies on, while allowing learning, teaching, and implementing cryptography.",
+    "summary_generated": true
   }
 }
