@@ -1,1 +1,6 @@
-{}
+{
+  "openai/usage-policies": {
+    "hash": "7acce5d35cc992c9b2c0419b402570626ce41e1552eef33794759b4c839c95cd",
+    "first_seen": "2026-12-11"
+  }
+}
