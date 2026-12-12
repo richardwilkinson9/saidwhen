@@ -460,5 +460,12 @@
     "why": "2 lines of binding language were added — this changes what someone is permitted or required to do.",
     "summary": "Anthropic's usage policy added a new section banning use of its products to develop new or improved methods for breaking widely used cryptography or solving the math it relies on, while allowing learning, teaching, and implementing cryptography.",
     "summary_generated": true
+  },
+  "5cb842410b44fa1583bc6ee462e12b6da38071f6:openai/usage-policies": {
+    "doc": "openai/usage-policies",
+    "significance": "routine",
+    "why": "No binding language changed. Likely wording, structure or navigation.",
+    "summary": "The list of OpenAI models named in the policy was updated, replacing \"GPT-5.6\" with \"GPT-6.3 Astra\".",
+    "summary_generated": true
   }
 }
