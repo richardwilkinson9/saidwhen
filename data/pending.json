@@ -1,6 +1,10 @@
 {
   "openai/usage-policies": {
-    "hash": "765b972a34bec934cc9f444e9d2c627ffc57539c1d8abf4542eb9d22eb6e3e63",
-    "first_seen": "2026-12-17"
+    "hash": "7d715c8bd42038b1d6766f601f55b6013b62272e2dcee8b358cef7365246c1bc",
+    "first_seen": "2026-12-18"
+  },
+  "anthropic/model-deprecations": {
+    "hash": "402cf1076a3e188dc2b00477e0a83906b52d941b7ca54b28a617104e9a23df37",
+    "first_seen": "2026-12-18"
   }
 }
