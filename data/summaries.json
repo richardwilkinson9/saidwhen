@@ -467,5 +467,12 @@
     "why": "No binding language changed. Likely wording, structure or navigation.",
     "summary": "The list of OpenAI models named in the policy was updated, replacing \"GPT-5.6\" with \"GPT-6.3 Astra\".",
     "summary_generated": true
+  },
+  "864a4c1a39fb408016472b0cae80c3434d9f96ec:openai/usage-policies": {
+    "doc": "openai/usage-policies",
+    "significance": "notable",
+    "why": "3 lines of binding language were added — this changes what someone is permitted or required to do.",
+    "summary": "OpenAI's usage policy now prohibits developing or improving attacks on widely used cryptography, including mathematical work that materially advances such attacks, effective December 17, 2026; the page also gained a monthly update note and language-list changes.",
+    "summary_generated": true
   }
 }
