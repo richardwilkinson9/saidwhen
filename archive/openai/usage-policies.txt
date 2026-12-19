@@ -20,9 +20,10 @@ Log in Try ChatGPT (opens in a new window)
 - Foundation (opens in a new window)
 Try ChatGPT (opens in a new window) Login
 OpenAI Select language
-Effective: November 20, 2026
+English (United States) العربية አማርኛ հայերեն বাংলা bosanski български မြန်မာ català hrvatski čeština dansk Nederlands eesti suomi français (Canada) français (France) ქართული Deutsch Ελληνικά ગુજરાતી हिन्दी magyar íslenska Indonesia Gaeilge italiano 日本語 ಕನ್ನಡ қазақ тілі 한국어 latviešu lietuvių македонски മലയാളം Malti मराठी монгол norsk bokmål polski português (Brasil) português (Portugal) română русский slovenčina slovenščina српски Soomaali español (Latinoamérica) español (España) Kiswahili svenska Filipino தமிழ் తెలుగు ไทย Türkçe українська اردو Tiếng Việt 中文 (中国) 中文 (台灣) 中文 (中國香港特別行政區)
+Effective: December 17, 2026
 Usage policies
-Effective: November 20, 2026 | Previous Version ⁠
+Effective: December 17, 2026 | Previous Version ⁠
 We aim for our tools to be used safely and responsibly, while maximizing your control over how you use them. In building our Usage Policies, we keep a few important things in mind.
 We empower users to innovate with AI . We build AI products that maximize helpfulness and freedom, while ensuring safety. Usage Policies are just one way we set clear expectations for the use of our products within a broader safety ecosystem that sets responsible guardrails across our services. You can learn more about our safety approach and our commitment to customizability, transparency, and intellectual freedom to explore, debate, and create with AI.
 Responsible use is a shared priority . We assume the very best of our users. Our terms and policies —including these Usage Policies—set a reasonable bar for acceptable use. Our rules are no substitute for legal requirements, professional duties, or ethical obligations that should influence how people use AI. We hold people accountable for inappropriate use of our services, and breaking or circumventing our rules and safeguards may mean you lose access to our systems or experience other penalties.
@@ -37,6 +38,7 @@ Your use of OpenAI services must follow these Usage Policies:
 - weapons development, procurement, or use, including conventional weapons or CBRNE
 - illicit activities, goods, or services
 - destruction, compromise, or breach of another’s system or property, including malicious or abusive cyber activity or attempts to infringe on intellectual property rights of others
+- developing or improving attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised. This restriction does not apply to explaining published work, using cryptography, designing new cryptographic schemes, or conducting mathematical research unrelated to such attacks.
 - real money gambling
 - building or offering AI tools that provide others with tailored advice that requires a license, without appropriate involvement by a licensed professional. You also may not state or imply that the AI itself holds professional credentials or authorization.
 - unsolicited safety testing
@@ -90,7 +92,11 @@ Your use of OpenAI services must follow these Usage Policies:
 OpenAI-approved use. Some otherwise prohibited uses of our services are beneficial to society provided there are appropriate safeguards. To support those uses, OpenAI may grant specific partners case-by-case exceptions to certain restrictions in these Usage Policies. We review factors such as the partner, proposed use, applicable safeguards, and the partner’s compliance commitments. These uses may require written terms and apply only to the approved partner, use, and conditions. For example:
 - National security, intelligence, and law enforcement. Subject to the requirements described above, and as described in our Principles for National Security Partnerships ⁠ (opens in a new window) , we support national security, intelligence, and law enforcement uses of our services that benefit people, strengthen democratic governance, and preserve appropriate human judgment and accountability. But all customers and uses must comply with our requirements on preserving human judgment and accountability over high stakes decisions, including the use of force, in the national security and law enforcement space, and with other prohibitions in our Principles on the use of our tools for mass domestic surveillance and evasion of legal obligations, oversight, or accountability.
 Providing access to our models. If you operate a model-access intermediary platform or other service that enables third parties to directly access OpenAI models, you must obtain our prior review and approval. This requirement does not apply solely because an application integrates OpenAI models to power its features or functionality.
+Monthly Update
+When using OpenAI’s services, you must follow our Usage Policies. We update these rules occasionally both to ensure they are not overly restrictive and to strengthen protections for our users. Here’s what changed.
+Added a prohibition on using OpenAI’s services to develop or improve attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised.
 Changelog
+- 2026-12-17: We’ve updated our Usage Policies to prohibit using our services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks, even if no system has been compromised. This change is effective December 17, 2026.
 - 2026-10-21: We’ve updated our Usage Policies to clarify restrictions on using OpenAI models and outputs to train other models. We’ve also clarified protections for children and teens and requirements for high-stakes uses. The update also incorporates our existing national security principles and sets out approval requirements for national security and law enforcement uses, as well as for model-access intermediaries. These changes are effective November 20, 2026.
 - 2025-10-29: We’ve updated our Usage Policies to reflect a universal set of policies across OpenAI products and services.
 - 2025-01-29: We’ve updated our Universal Policies to clarify prohibitions under applicable laws.
@@ -105,20 +111,20 @@ Changelog
 - 2021-08-04: Updated with information related to code generation.
 - 2021-03-12: Added detailed case-by-case requirements; small copy and ordering edits.
 - 2021-02-26: Clarified the impermissibility of Tweet and Instagram generators.
-Research
+Research Research
 - Research Index
 - Research Overview
 - Economic Research
-Latest Advancements
+Latest Advancements Latest Advancements
 - GPT-6.3 Astra
 - GPT-6.2
 - GPT-6.1 Sol
 - GPT-6 Astra
-Safety
+Safety Safety
 - Deployment Safety (opens in a new window)
 - Security & Privacy
 - Trust & Transparency
-Products
+Products Products
 - ChatGPT (opens in a new window)
 - ChatGPT Business (opens in a new window)
 - ChatGPT Enterprise (opens in a new window)
@@ -126,11 +132,11 @@ Products
 - Codex
 - Dots (opens in a new window)
 - Release Notes
-API Platform
+API Platform API Platform
 - Overview
 - API Log In (opens in a new window)
 - Docs (opens in a new window)
-Business
+Business Business
 - Overview
 - Solutions
 - Resources
@@ -138,31 +144,31 @@ Business
 - Customer Stories
 - Partner Network
 - Contact Sales
-Developers
+Developers Developers
 - Plugins (opens in a new window)
 - Models (opens in a new window)
 - Docs (opens in a new window)
 - Resources (opens in a new window)
 - Developer Forum (opens in a new window)
-Company
+Company Company
 - About Us
 - Our Charter
 - Careers
 - News
-Support
+Support Support
 - Help Center (opens in a new window)
 - OpenAI Status (opens in a new window)
-More
+More More
 - Stories
 - Academy
 - Supply Co.
 - Livestreams
 - Podcast
 - RSS
-Terms & Policies
+Terms & Policies Terms & Policies
 - Terms of Use
 - Privacy Policy
 - Other Policies
 (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window)
 OpenAI © 2015–2026 Your privacy choices
-English United States
+shqip አማርኛ العربية հայերեն বাংলা bosanski български မြန်မာ català 中文 中国 中文 中國香港特別行政區 中文 台灣 hrvatski čeština dansk Nederlands English United States eesti Filipino suomi français Canada français France ქართული Deutsch Ελληνικά ગુજરાતી עברית हिन्दी magyar íslenska Indonesia Gaeilge italiano 日本語 Jawa ಕನ್ನಡ қазақ тілі 한국어 latviešu lietuvių македонски Melayu മലയാളം Malti मराठी монгол norsk bokmål فارسی polski português Brasil português Portugal ਪੰਜਾਬੀ română русский српски slovenčina slovenščina Soomaali español España español Latinoamérica Kiswahili svenska தமிழ் తెలుగు ไทย Türkçe українська اردو Tiếng Việt English United States
