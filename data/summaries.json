@@ -474,5 +474,19 @@
     "why": "3 lines of binding language were added — this changes what someone is permitted or required to do.",
     "summary": "OpenAI's usage policy now prohibits developing or improving attacks on widely used cryptography, including mathematical work that materially advances such attacks, effective December 17, 2026; the page also gained a monthly update note and language-list changes.",
     "summary_generated": true
+  },
+  "7d984399be6f1458b7b7c9e6db915c722bbde099:anthropic/model-deprecations": {
+    "doc": "anthropic/model-deprecations",
+    "significance": "notable",
+    "why": "2 lines of binding language were added — this changes what someone is permitted or required to do.",
+    "summary": "The page's note about other platforms' retirement dates was reworded to point readers to \"which retirement dates apply\" instead of \"Overview\" and \"Migrating to replacements,\" and \"Previous/Next\" navigation links were added.",
+    "summary_generated": true
+  },
+  "7d984399be6f1458b7b7c9e6db915c722bbde099:meta/llama-use-policy": {
+    "doc": "meta/llama-use-policy",
+    "significance": "routine",
+    "why": "No binding language changed. Likely wording, structure or navigation.",
+    "summary": "The navigation bar was rearranged: \"Community\" and \"Contact Sales\" links were removed, and \"Documentation\" and the login link (now worded \"Log in\") were moved to different positions.",
+    "summary_generated": true
   }
 }
