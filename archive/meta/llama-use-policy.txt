@@ -5,9 +5,9 @@
 
 Acceptable Use Policy
 Skip to content
-Documentation Products Models Resources Community Enterprise ↗
-Contact Sales
-Login
+Products Models Resources Enterprise ↗
+Documentation
+Log in
 Llama 3
 Acceptable Use Policy
 Meta is committed to promoting safe and fair use of its tools and features, including Meta Llama 3. If you access or use Meta Llama 3, you agree to this Acceptable Use Policy (“ Policy ”). The most recent copy of this policy can be found at https://developer.meta.com/ai/llama3/use-policy .
