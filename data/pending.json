@@ -1,6 +1,6 @@
 {
-  "anthropic/model-deprecations": {
-    "hash": "40701290ad93062461e859815ff9f015c202a63b8a6548e5f04619571a85f41d",
-    "first_seen": "2026-12-22"
+  "meta/llama-use-policy": {
+    "hash": "ca600c4c1623850fd29eaf23bcc95a7688bb88d0ab48bcf79dd166b0efb40435",
+    "first_seen": "2026-12-23"
   }
 }
