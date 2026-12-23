@@ -488,5 +488,12 @@
     "why": "No binding language changed. Likely wording, structure or navigation.",
     "summary": "The navigation bar was rearranged: \"Community\" and \"Contact Sales\" links were removed, and \"Documentation\" and the login link (now worded \"Log in\") were moved to different positions.",
     "summary_generated": true
+  },
+  "2d3533be5b8cb98752f912e1980a27e221113550:anthropic/model-deprecations": {
+    "doc": "anthropic/model-deprecations",
+    "significance": "routine",
+    "why": "No binding language changed. Likely wording, structure or navigation.",
+    "summary": "Anthropic listed Claude Opus 5.6 and Sonnet 5.6 as active, and now names them as replacements for two older models, keeping Opus 5.5 as an alternative.",
+    "summary_generated": true
   }
 }
