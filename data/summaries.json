@@ -495,5 +495,12 @@
     "why": "No binding language changed. Likely wording, structure or navigation.",
     "summary": "Anthropic listed Claude Opus 5.6 and Sonnet 5.6 as active, and now names them as replacements for two older models, keeping Opus 5.5 as an alternative.",
     "summary_generated": true
+  },
+  "b4081203b6f5eb999265e3c5d179e089bd1fddb3:meta/llama-use-policy": {
+    "doc": "meta/llama-use-policy",
+    "significance": "routine",
+    "why": "No binding language changed. Likely wording, structure or navigation.",
+    "summary": "The navigation menu now shows \"Contact Sales\" and \"Start building\" links in place of \"Log in\", with \"Documentation\" moved onto the same line as other menu items.",
+    "summary_generated": true
   }
 }
